@@ -111,11 +111,11 @@ ninja.data = [{
             window.open("https://open.spotify.com/episode/62AnqaBHqLAfk2tIYUROpe", "_blank");
           
         },
-      },{id: "post-youtube",
+      },{id: "post-https-www-youtube-com-watch-v-el0uk15hlnc",
         
-          title: '- YouTube <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'https://www.youtube.com/watch?v=EL0Uk15HlNc <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        description: "",
         section: "Posts",
         handler: () => {
           
@@ -133,22 +133,22 @@ ninja.data = [{
             window.open("https://www.neurasound.com", "_blank");
           
         },
-      },{id: "post-youtube",
+      },{id: "post-https-www-youtube-com-watch-v-pkk5yy0sdji",
         
-          title: '- YouTube <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'https://www.youtube.com/watch?v=PkK5Yy0SdjI <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        description: "",
         section: "Posts",
         handler: () => {
           
             window.open("https://www.youtube.com/watch?v=PkK5Yy0SdjI", "_blank");
           
         },
-      },{id: "post-youtube",
+      },{id: "post-https-www-youtube-com-watch-v-m0ufxyw-wto",
         
-          title: '- YouTube <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'https://www.youtube.com/watch?v=M0uFxyw_WTo <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        description: "",
         section: "Posts",
         handler: () => {
           
