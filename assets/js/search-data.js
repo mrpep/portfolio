@@ -23,7 +23,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-fast-music-source-separation",
+        },{id: "post-universal-neural-amp-modeling-packing-3-258-guitar-amplifiers-into-one-real-time-wavenet",
+        
+          title: "Universal Neural Amp Modeling: Packing 3,258 Guitar Amplifiers into One Real-Time WaveNet",
+        
+        description: "Learning a continuous map of thousands of guitar amplifiers inside a single real-time neural network",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/universal-nam/";
+          
+        },
+      },{id: "post-fast-music-source-separation",
         
           title: "Fast Music Source Separation",
         
@@ -89,9 +100,9 @@ ninja.data = [{
             window.location.href = "/blog/2023/stereounmix/";
           
         },
-      },{id: "post-inteligencia-artificial-aplicada-al-sonido-tamaba-podcast-podcast-on-spotify",
+      },{id: "post-inteligencia-artificial-aplicada-al-sonido-listen-to-the-podcast-on-spotify",
         
-          title: 'INTELIGENCIA ARTIFICIAL APLICADA AL SONIDO  - TAMABA PODCAST  | Podcast on Spotify <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'INTELIGENCIA ARTIFICIAL APLICADA AL SONIDO  | Listen to the Podcast on Spotify <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
         description: "Listen to this episode from TAMABA PODCAST  on Spotify. ¿Computadoras que componen música 24/7? ¿Voces clonadas? ¿Máquinas entrenadas para avisar desmontes ilegales? Conversamos con Leonardo Pepino, estudiante del Doctorado en Computación en la UBA, que se encuentra trabajando en la intersección entre inteligencia artificial y audio. Se tomó un rato libre dentro de sus tareas como pasante en Google para charlar sobre estos temas.   ",
         section: "Posts",
@@ -144,22 +155,22 @@ ninja.data = [{
             window.open("https://www.youtube.com/watch?v=M0uFxyw_WTo", "_blank");
           
         },
-      },{id: "post-mundo-untref-inteligencia-artificial-para-desarmar-y-armar-la-música-mundo-untref",
+      },{id: "post-godaddy-website-security-access-denied",
         
-          title: 'MUNDO UNTREF - Inteligencia artificial para desarmar (y armar) la música - MUNDO... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'GoDaddy Website Security - Access Denied <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "Leonardo Pepino es egresado de la carrera de Ingeniería de Sonido y enfocó su tesis de grado en un proyecto que separa fuentes musicales.",
+        description: "",
         section: "Posts",
         handler: () => {
           
             window.open("https://www.untref.edu.ar/mundountref/leonardo-pepino-ingenieria-sonido-proyecto", "_blank");
           
         },
-      },{id: "post-mundo-untref-un-estudiante-de-la-untref-expondrá-su-proyecto-en-las-jaas-mundo-untref",
+      },{id: "post-godaddy-website-security-access-denied",
         
-          title: 'MUNDO UNTREF - Un estudiante de la UNTREF expondrá su proyecto en las... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'GoDaddy Website Security - Access Denied <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "Leonardo Pepino presentará un software que separa fuentes musicales en las Jornadas de Acústica, Audio y Sonido que se realizarán esta semana.",
+        description: "",
         section: "Posts",
         handler: () => {
           
