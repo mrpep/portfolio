@@ -71,7 +71,7 @@ _styles: >
 
 ## Introduction
 
-*This is what a Google Deepmind scientist builds over a weekend of vibe-coding :)*
+*This is what a Google Deepmind scientist builds in his free time over a weekend of vibe-coding (a personal side project, unrelated to work) :)*
 
 [Neural Amp Modeler (NAM)](https://github.com/sdatkinson/neural-amp-modeler) captures real guitar gear into compact causal WaveNets that run in real time. To create a capture, you send a standard calibration signal through an amplifier or pedal, record the output, and train a lightweight WaveNet to approximate that input-to-output mapping. Each capture is saved as a `.nam` file with its own set of weights, and communities like [TONE3000](https://www.tone3000.com/) have shared thousands of them.
 
