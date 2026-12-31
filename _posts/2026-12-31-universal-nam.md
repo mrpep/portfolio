@@ -162,8 +162,9 @@ Beyond the universal WaveNet model itself, the repo already includes a full real
 This project was only possible because of the open-source audio, DSP, and ML community:
 
 <ul class="nam3-bullets">
-  <li><a href="https://github.com/sdatkinson/neural-amp-modeler"><strong>Neural Amp Modeler (NAM)</strong></a> by Steven Atkinson for the WaveNet architecture, calibration probe, and open <code>.nam</code> ecosystem.</li>
-  <li><a href="https://www.tone3000.com/"><strong>TONE3000</strong></a> and its contributors for sharing thousands of <code>.nam</code> amp captures, cabinet IRs, and reverb IRs.</li>
+  <li><a href="https://github.com/sdatkinson/neural-amp-modeler"><strong>Neural Amp Modeler (NAM)</strong></a> by Steven Atkinson for the WaveNet architecture, official <code>v3_0_0.wav</code> calibration probe, and open <code>.nam</code> ecosystem.</li>
+  <li><a href="https://www.tone3000.com/"><strong>TONE3000</strong></a> and its contributors for sharing thousands of <code>.nam</code> amp captures, guitar DI preview loops, cabinet IRs, and reverb IRs.</li>
+  <li><a href="https://huggingface.co/datasets/Julian-br/GuitarJam"><strong>GuitarJam</strong></a> (<code>Julian-br/GuitarJam</code>) on Hugging Face for raw unprocessed electric guitar DI recordings used during training and evaluation.</li>
   <li><a href="https://github.com/Yahiake/LiveWDF"><strong>LiveWDF</strong></a> for real-time Wave Digital Filter circuit simulation and editable analog pedal schematics.</li>
   <li><a href="https://www.openair.hosted.york.ac.uk/"><strong>OpenAIR (University of York)</strong></a> for open-access acoustic space impulse responses used in the convolution reverb loader.</li>
   <li><a href="https://github.com/lmcinnes/umap"><strong>UMAP</strong></a> for projecting the 192D embedding manifold into an interactive 2D map, along with <a href="https://arxiv.org/abs/1709.07871"><strong>FiLM</strong></a> and <a href="https://arxiv.org/abs/1904.04971"><strong>CondConv</strong></a> for the conditioning building blocks.</li>
