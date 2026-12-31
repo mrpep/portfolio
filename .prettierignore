@@ -6,6 +6,7 @@ assets/js/distillpub/template.v2.js
 assets/js/search/*.js
 assets/plotly/demo.html
 assets/json/resume.json
+assets/nam3_demo/**
 lighthouse_results/**
 _pages/about.md
 _posts/*.md
