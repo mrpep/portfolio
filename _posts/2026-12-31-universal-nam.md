@@ -20,6 +20,7 @@ authors:
 _styles: >
     .nam3-explorer,
     .nam3-arch-widget,
+    .nam3-training-curves,
     .nam3-diagram {
       grid-column: page;
     }
@@ -85,7 +86,7 @@ A standard NAM model passes a mono guitar DI signal through a 23-layer dilated c
 
 To turn a single WaveNet into a universal model over 3,258 amps, we widen the network slightly (to 16 channels, 47K audio parameters) and **condition it on a learned amp embedding** $z \in \mathbb{R}^{192}$ that summarizes the tonal and nonlinear characteristics of a specific amp or pedal
 
-<link rel="stylesheet" href="{{ '/assets/nam3_demo/umap_explorer.css' | relative_url }}?v=6">
+<link rel="stylesheet" href="{{ '/assets/nam3_demo/umap_explorer.css' | relative_url }}?v=7">
 <div class="nam3-arch-widget"></div>
 <script src="{{ '/assets/nam3_demo/arch_explorer.js' | relative_url }}?v=7"></script>
 
@@ -112,9 +113,12 @@ Building the architecture above was only half the problem. Training a single Wav
   <li><strong>High-gain tail amps and broken outliers:</strong> Extreme metal preamps needed looser weight-delta caps ($c_{\text{cap}}$) to reach high preamp gain, while naive hard-example oversampling broke training by focusing on a few un-fittable high-lag captures. Oversampling only the solvable medium-hard band stabilized training and pushed <strong>86.5%</strong> of amps below -10 dB ESR.</li>
 </ul>
 
+<div class="nam3-training-curves"></div>
+<script src="{{ '/assets/nam3_demo/training_curves.js' | relative_url }}?v=1"></script>
+
 <figure class="nam3-diagram">
-  <img src="{{ '/assets/nam3_demo/discoveries_chart.svg' | relative_url }}?v=3" alt="Step-by-step accuracy improvement, tonal spread across amps, and volume consistency when switching amps">
-  <figcaption>Left: median shift-ESR across the major design changes, relative to the -10 dB close-match mark. Top right: tonal spread of 128 amps on the same guitar riff (collapsed to 47% under joint training vs. 99.5% matching original NAM). Bottom right: volume gap from quietest to loudest amp (5th to 95th percentile) before and after real-guitar calibration.</figcaption>
+  <img src="{{ '/assets/nam3_demo/diversity_loudness.svg' | relative_url }}" alt="Tonal variety across 128 real amps and volume consistency when switching amps">
+  <figcaption>Left: tonal spread of 128 amps on the same guitar riff (collapsed to 47% under joint training vs. 99.5% matching original NAM). Right: volume gap from quietest to loudest amp (5th to 95th percentile) before and after real-guitar calibration.</figcaption>
 </figure>
 
 ## Explore the Learned Amp Galaxy

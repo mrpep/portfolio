@@ -799,6 +799,96 @@
   flex-wrap: wrap;
   gap: 10px;
   font-size: 0.73rem;
-  color: #93a4c0;
+  color: #c8d8f0;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+/* Animated Training Curve Storyteller */
+.nam3-tc-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.nam3-tc-sub {
+  font-size: 0.77rem;
+  color: #c8d8f0;
+  margin-top: 2px;
+}
+.nam3-tc-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nam3-tc-controls .tc-play {
+  border-color: #26d4ff;
+  color: #4ae0ff;
+}
+.nam3-tc-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.nam3-tc-pill {
+  background: #141c2e;
+  color: #c8d8f0;
+  border: 1px solid #2e3f5e;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font: 700 0.75rem ui-monospace, SFMono-Regular, Menlo, monospace;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.nam3-tc-pill:hover { border-color: var(--sc, #26d4ff); color: #ffffff; }
+.nam3-tc-pill.seen { border-color: #3f5275; color: #dce7f7; opacity: 0.85; }
+.nam3-tc-pill.active {
+  background: #19263d;
+  border-color: var(--sc, #26d4ff);
+  color: #ffffff;
+  box-shadow: 0 0 0 1px var(--sc, #26d4ff);
+}
+.nam3-tc-canvas-wrap {
+  background: #080c14;
+  border: 1px solid #1e293d;
+  border-radius: 9px;
+  padding: 6px;
+}
+.nam3-tc-canvas {
+  width: 100%;
+  height: 300px;
+  display: block;
+  cursor: crosshair;
+}
+.nam3-tc-callout {
+  margin-top: 10px;
+  background: #111827;
+  border: 1px solid #24334d;
+  border-left: 4px solid #ffb02e;
+  border-radius: 0 8px 8px 0;
+  padding: 10px 13px;
+  transition: border-left-color 0.25s ease;
+}
+.nam3-tc-chdr {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+.nam3-tc-badge {
+  font: 700 0.75rem ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid #3c5075;
+  background: #0d1422;
+}
+.nam3-tc-note {
+  margin: 0 !important;
+  font-size: 0.83rem;
+  color: #dce7f7 !important;
+  line-height: 1.48;
 }
