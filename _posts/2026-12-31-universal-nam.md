@@ -71,7 +71,7 @@ _styles: >
 
 ## Introduction
 
-*This is what a Google Deepmind scientist builds in his free time over a weekend of vibe-coding (a personal side project, unrelated to work) :)*
+*This is what a Google Deepmind scientist builds in his free time over a weekend of vibe-coding :)*
 
 [Neural Amp Modeler (NAM)](https://github.com/sdatkinson/neural-amp-modeler) captures real guitar gear into compact causal WaveNets that run in real time. To create a capture, you send a standard calibration signal through an amplifier or pedal, record the output, and train a lightweight WaveNet to approximate that input-to-output mapping. Each capture is saved as a `.nam` file with its own set of weights, and communities like [TONE3000](https://www.tone3000.com/) have shared thousands of them.
 
@@ -105,16 +105,16 @@ Building the architecture above was only half the problem. Training a single Wav
 
 <ul class="nam3-bullets">
   <li><strong>Hidden latency and polarity shifts in community captures:</strong> Community <code>.nam</code> files do not share a single sample delay, and many invert phase. Training directly against raw teacher outputs blurs pick transients because the model tries to average conflicting delays. Measuring and calibrating integer lag and polarity per amp before training was essential.</li>
-  <li><strong>Loudness mismatch between test probes and real guitars:</strong> Normalizing amp output with NAM's synthetic sweep probe left an <strong>18.6 dB</strong> volume swing on actual guitar chords (clean amps came out much louder than compressed high-gain amps). Recalibrating every amp on real electric guitar recordings cut the raw volume spread across 90% of all 3,258 amps down to <strong>3.7 dB</strong>.</li>
+  <li><strong>Loudness mismatch between test probes and real guitars:</strong> Normalizing amp volume with NAM's synthetic sweep probe left an <strong>18.6 dB</strong> volume gap between the quietest and loudest amps (roughly an 8.5x jump when switching from a compressed metal amp to a clean amp on real guitar chords). Recalibrating every amp on real electric guitar recordings cut that spread across 90% of all 3,258 amps down to <strong>3.7 dB</strong>.</li>
   <li><strong>FiLM alone hit a hard ceiling:</strong> Scaling and shifting activations could not synthesize distinct multi-stage preamp clipping and tone stacks across thousands of rigs, stalling near -4 dB ESR. Letting the hypernetwork modify full-rank temporal filters via CondConv templates delivered the largest jump in waveform accuracy.</li>
-  <li><strong>Joint encoder-decoder training caused latent collapse:</strong> Training an audio encoder and WaveNet decoder together with an attractive consistency loss collapsed all amps into a tiny 3.4-dimensional subspace (timbre spread dropped to <strong>0.47x</strong> of ground truth). Moving across the map barely changed the sound.</li>
-  <li><strong>Switching to decoder-only training restored full diversity:</strong> Removing the encoder in Stage 1 and optimizing a direct embedding table $Z^*$ with dB-scale Log-ESR, multi-resolution STFT, and a differentiable 16-band timbre diversity loss immediately recovered full tonal variety (<strong>0.995x</strong> timbre spread across real amps, with smooth midpoint morphs).</li>
+  <li><strong>Joint encoder-decoder training caused latent collapse:</strong> Training an audio encoder and WaveNet decoder together with an attractive consistency loss collapsed all amps into a tiny 3.4-dimensional subspace (tonal spread across 128 amps shrank to <strong>47%</strong> of real NAM amps). Moving across the map barely changed the sound.</li>
+  <li><strong>Switching to decoder-only training restored full diversity:</strong> Removing the encoder in Stage 1 and optimizing a direct embedding table $Z^*$ with dB-scale Log-ESR, multi-resolution STFT, and a differentiable 16-band timbre diversity loss immediately recovered full tonal variety (<strong>99.5%</strong> of real amps' tonal spread, with smooth midpoint morphs).</li>
   <li><strong>High-gain tail amps and broken outliers:</strong> Extreme metal preamps needed looser weight-delta caps ($c_{\text{cap}}$) to reach high preamp gain, while naive hard-example oversampling broke training by focusing on a few un-fittable high-lag captures. Oversampling only the solvable medium-hard band stabilized training and pushed <strong>86.5%</strong> of amps below -10 dB ESR.</li>
 </ul>
 
 <figure class="nam3-diagram">
-  <img src="{{ '/assets/nam3_demo/discoveries_chart.svg' | relative_url }}?v=2" alt="Accuracy, timbre diversity, and loudness calibration results">
-  <figcaption>Left: median shift-ESR across the major design changes. Right: recovering full timbre diversity after latent collapse and cutting raw loudness swing with real-guitar calibration.</figcaption>
+  <img src="{{ '/assets/nam3_demo/discoveries_chart.svg' | relative_url }}?v=3" alt="Step-by-step accuracy improvement, tonal spread across amps, and volume consistency when switching amps">
+  <figcaption>Left: median shift-ESR across the major design changes, relative to the -10 dB close-match mark. Top right: tonal spread of 128 amps on the same guitar riff (collapsed to 47% under joint training vs. 99.5% matching original NAM). Bottom right: volume gap from quietest to loudest amp (5th to 95th percentile) before and after real-guitar calibration.</figcaption>
 </figure>
 
 ## Explore the Learned Amp Galaxy
