@@ -37,7 +37,7 @@
       color: "#c084fc",
       dashedJoin: [190, -11.94],
       pts: [[191,-11.14],[192,-11.31],[193,-11.44],[194,-11.38],[195,-11.51],[200,-11.77],[205,-12.27],[210,-12.43],[215,-11.93],[220,-12.2],[225,-12.52],[230,-12.39],[235,-12.61],[240,-12.47],[245,-12.52],[250,-12.23],[255,-12.89],[260,-13.02],[265,-13.07],[270,-12.91],[275,-12.84],[280,-13.04],[285,-12.9],[290,-13.33],[295,-13.63],[300,-13.74],[305,-13.78],[310,-13.89],[315,-13.9],[320,-13.87],[325,-13.97],[330,-14.12],[335,-14.23],[340,-14.18],[345,-14.36],[350,-14.26],[355,-14.27],[360,-14.28],[365,-14.26],[370,-14.44]],
-      note: "Fine-tuned from Stage 3 after recalibrating amp volume on real guitar chords (cutting loudness swing from 18.6 to 3.8 dB), relaxing weight caps for metal preamps, and filtering broken high-lag outliers.",
+      note: "Fine-tuned from Stage 3 after recalibrating amp loudness on real guitar chords (cutting loudness swing from 18.6 to 3.8 dB), relaxing weight caps for metal preamps, and filtering broken high-lag outliers.",
     },
     {
       id: "cc64",

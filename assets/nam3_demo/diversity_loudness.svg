@@ -66,9 +66,9 @@
   <circle cx="392" cy="170" r="3.8" fill="#34e084"/>
   <circle cx="419" cy="170" r="3.8" fill="#34e084"/>
 
-  <!-- RIGHT PANEL: VOLUME JUMP WHEN SWITCHING AMPS -->
+  <!-- RIGHT PANEL: LOUDNESS JUMP WHEN SWITCHING AMPS -->
   <rect x="468" y="18" width="432" height="184" rx="10" class="panel"/>
-  <text x="486" y="42" class="h1">Volume Jump When Switching Amps</text>
+  <text x="486" y="42" class="h1">Loudness Jump When Switching Amps</text>
   <text x="486" y="59" class="sub">Loudness gap between quietest &amp; loudest amps (5th to 95th pct)</text>
 
   <text x="486" y="94" class="lbl">Before: calibrated on synthetic test sweeps</text>

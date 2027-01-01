@@ -106,7 +106,7 @@ Building the architecture above was only half the problem. Training a single Wav
 
 <ul class="nam3-bullets">
   <li><strong>Hidden latency and polarity shifts in community captures:</strong> Community <code>.nam</code> files do not share a single sample delay, and many invert phase. Training directly against raw teacher outputs blurs pick transients because the model tries to average conflicting delays. Measuring and calibrating integer lag and polarity per amp before training was essential.</li>
-  <li><strong>Loudness mismatch between test probes and real guitars:</strong> Normalizing amp volume with NAM's synthetic sweep probe left an <strong>18.6 dB</strong> volume gap between the quietest and loudest amps (roughly an 8.5x jump when switching from a compressed metal amp to a clean amp on real guitar chords). Recalibrating every amp on real electric guitar recordings cut that spread across 90% of all 3,258 amps down to <strong>3.7 dB</strong>.</li>
+  <li><strong>Loudness mismatch between test probes and real guitars:</strong> Normalizing amp loudness with NAM's synthetic sweep probe left an <strong>18.6 dB</strong> loudness gap between the quietest and loudest amps (roughly an 8.5x jump when switching from a compressed metal amp to a clean amp on real guitar chords). Recalibrating every amp on real electric guitar recordings cut that spread across 90% of all 3,258 amps down to <strong>3.7 dB</strong>.</li>
   <li><strong>FiLM alone hit a hard ceiling:</strong> Scaling and shifting activations could not synthesize distinct multi-stage preamp clipping and tone stacks across thousands of rigs, stalling near -4 dB ESR. Letting the hypernetwork modify full-rank temporal filters via CondConv templates delivered the largest jump in waveform accuracy.</li>
   <li><strong>Joint encoder-decoder training caused latent collapse:</strong> Training an audio encoder and WaveNet decoder together with an attractive consistency loss collapsed all amps into a tiny 3.4-dimensional subspace (tonal spread across 128 amps shrank to <strong>47%</strong> of real NAM amps). Moving across the map barely changed the sound.</li>
   <li><strong>Switching to decoder-only training restored full diversity:</strong> Removing the encoder in Stage 1 and optimizing a direct embedding table $Z^*$ with dB-scale Log-ESR, multi-resolution STFT, and a differentiable 16-band timbre diversity loss immediately recovered full tonal variety (<strong>99.5%</strong> of real amps' tonal spread, with smooth midpoint morphs).</li>
@@ -114,11 +114,11 @@ Building the architecture above was only half the problem. Training a single Wav
 </ul>
 
 <div class="nam3-training-curves"></div>
-<script src="{{ '/assets/nam3_demo/training_curves.js' | relative_url }}?v=1"></script>
+<script src="{{ '/assets/nam3_demo/training_curves.js' | relative_url }}?v=2"></script>
 
 <figure class="nam3-diagram">
-  <img src="{{ '/assets/nam3_demo/diversity_loudness.svg' | relative_url }}" alt="Tonal variety across 128 real amps and volume consistency when switching amps">
-  <figcaption>Left: tonal spread of 128 amps on the same guitar riff (collapsed to 47% under joint training vs. 99.5% matching original NAM). Right: volume gap from quietest to loudest amp (5th to 95th percentile) before and after real-guitar calibration.</figcaption>
+  <img src="{{ '/assets/nam3_demo/diversity_loudness.svg' | relative_url }}?v=2" alt="Tonal variety across 128 real amps and loudness consistency when switching amps">
+  <figcaption>Left: tonal spread of 128 amps on the same guitar riff (collapsed to 47% under joint training vs. 99.5% matching original NAM). Right: loudness gap from quietest to loudest amp (5th to 95th percentile) before and after real-guitar calibration.</figcaption>
 </figure>
 
 ## Explore the Learned Amp Galaxy
