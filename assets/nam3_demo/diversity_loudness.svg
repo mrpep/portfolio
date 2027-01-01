@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" role="img" aria-label="Tonal variety across 128 amps and volume consistency when switching amps">
+  <style>
+    .bg { fill: #0b0f18; stroke: #243046; stroke-width: 1.5; }
+    .panel { fill: #111827; stroke: #243046; stroke-width: 1.2; }
+    .h1 { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #f1f5fb; }
+    .sub { font: 500 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #a8bddb; }
+    .lbl { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #e6effc; }
+    .mono { font: 700 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #ffffff; }
+    .axis { font: 600 10px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #9fb5d4; }
+    .track { fill: #0a101c; stroke: #263652; stroke-width: 1; }
+  </style>
+
+  <rect x="4" y="4" width="912" height="212" rx="14" class="bg"/>
+
+  <!-- LEFT PANEL: TONAL VARIETY (DOT SPREAD) -->
+  <rect x="20" y="18" width="432" height="184" rx="10" class="panel"/>
+  <text x="36" y="42" class="h1">Tonal Variety Across 128 Real Amps</text>
+  <text x="36" y="59" class="sub">How widely different amps spread in tone on the same guitar riff</text>
+
+  <text x="150" y="79" class="axis">dark / warm</text>
+  <text x="434" y="79" text-anchor="end" class="axis">bright / bite</text>
+
+  <!-- Original NAM -->
+  <text x="36" y="99" class="lbl">Original NAM</text>
+  <text x="36" y="112" class="axis">ground truth</text>
+  <rect x="150" y="86" width="284" height="24" rx="6" class="track"/>
+  <line x1="162" y1="98" x2="422" y2="98" stroke="#4a628a" stroke-width="2"/>
+  <circle cx="164" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="190" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="218" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="246" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="274" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="302" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="332" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="362" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="390" cy="98" r="3.8" fill="#a8bddb"/>
+  <circle cx="420" cy="98" r="3.8" fill="#a8bddb"/>
+
+  <!-- Collapsed -->
+  <text x="36" y="135" class="lbl" fill="#ff96a5">Collapsed</text>
+  <text x="36" y="148" class="axis">47% spread</text>
+  <rect x="150" y="122" width="284" height="24" rx="6" class="track"/>
+  <line x1="234" y1="134" x2="352" y2="134" stroke="#ff5d73" stroke-width="2.5"/>
+  <circle cx="240" cy="134" r="3.8" fill="#ff5d73"/>
+  <circle cx="258" cy="134" r="3.8" fill="#ff5d73"/>
+  <circle cx="274" cy="134" r="3.8" fill="#ff5d73"/>
+  <circle cx="288" cy="134" r="3.8" fill="#ff5d73"/>
+  <circle cx="302" cy="134" r="3.8" fill="#ff5d73"/>
+  <circle cx="316" cy="134" r="3.8" fill="#ff5d73"/>
+  <circle cx="332" cy="134" r="3.8" fill="#ff5d73"/>
+  <circle cx="348" cy="134" r="3.8" fill="#ff5d73"/>
+
+  <!-- Final Model -->
+  <text x="36" y="171" class="lbl" fill="#4af096">Final Model</text>
+  <text x="36" y="184" class="axis">99.5% spread</text>
+  <rect x="150" y="158" width="284" height="24" rx="6" class="track"/>
+  <line x1="163" y1="170" x2="421" y2="170" stroke="#34e084" stroke-width="2.5"/>
+  <circle cx="165" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="192" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="220" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="248" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="276" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="304" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="334" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="364" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="392" cy="170" r="3.8" fill="#34e084"/>
+  <circle cx="419" cy="170" r="3.8" fill="#34e084"/>
+
+  <!-- RIGHT PANEL: LOUDNESS JUMP WHEN SWITCHING AMPS -->
+  <rect x="468" y="18" width="432" height="184" rx="10" class="panel"/>
+  <text x="486" y="42" class="h1">Loudness Jump When Switching Amps</text>
+  <text x="486" y="59" class="sub">Loudness gap between quietest &amp; loudest amps (5th to 95th pct)</text>
+
+  <text x="486" y="94" class="lbl">Before: calibrated on synthetic test sweeps</text>
+  <rect x="486" y="102" width="396" height="24" rx="5" class="track"/>
+  <rect x="488" y="104" width="348" height="20" rx="4" fill="#ffb02e"/>
+  <text x="828" y="118" text-anchor="end" class="mono" fill="#1e1507">18.6 dB swing (~8.5x louder!)</text>
+
+  <text x="486" y="152" class="lbl">After: calibrated on real guitar chords</text>
+  <rect x="486" y="160" width="396" height="24" rx="5" class="track"/>
+  <rect x="488" y="162" width="70" height="20" rx="4" fill="#26d4ff"/>
+  <text x="566" y="176" class="mono" fill="#7be5ff">3.7 dB swing (~1.5x, smooth morphs)</text>
+</svg>
